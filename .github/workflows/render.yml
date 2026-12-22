@@ -22,7 +22,7 @@ jobs:
       - name: Render MP4
         run: |
           mkdir -p out
-          npx remotion render src/index.ts Video out/perang-emu.mp4 \
+          VIDEO=02_emu npx remotion render src/index.ts Video out/perang-emu.mp4 \
             --concurrency=2 \
             --disallow-parallel-encoding
       - name: Upload rendered video
